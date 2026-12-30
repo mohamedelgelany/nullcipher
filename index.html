@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Null Cipher — Seven Ciphers and the Attacks That Break Them</title>
+<meta property="og:title" content="Null Cipher — Seven Ciphers and the Attacks That Break Them">
+<meta property="og:description" content="Interactive Caesar, Playfair, Hill, DES, RSA, AES and SHA-256, written from scratch, with the attacks that break the weak ones.">
+<meta name="description" content="Null Cipher. A Computer Security and Cryptography project: interactive Caesar, Playfair, Hill, DES, RSA, AES and SHA-256, written from scratch with step-by-step visualisation and full Arabic plaintext support.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/intro.css">
+<link rel="stylesheet" href="css/contact.css">
+<link rel="stylesheet" href="css/world.css">
+</head>
+<body>
+<script src="js/intro.js"></script>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="bg-scrim" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#home">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="16" cy="16" r="11"/>
+        <path d="M10 22 22 10"/>
+        <circle cx="16" cy="16" r="3.2" fill="currentColor" stroke="none"/>
+        <path d="M16 19.2V23" stroke-width="2"/>
+      </svg>
+    </span>
+    <span class="brand-text">
+      <strong>Null Cipher</strong>
+      <small>built from scratch, proven by tests</small>
+    </span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Project sections"></nav>
+  <div class="topbar-actions">
+    <a class="pill-outline" href="#video">Video</a>
+    <a class="pill-outline" href="#contact" data-dock="contact">Contact</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="view" id="home" data-view="home"></section>
+  <section class="view" id="caesar" data-view="caesar"></section>
+  <section class="view" id="playfair" data-view="playfair"></section>
+  <section class="view" id="hill" data-view="hill"></section>
+  <section class="view" id="des" data-view="des"></section>
+  <section class="view" id="rsa" data-view="rsa"></section>
+  <section class="view" id="aes" data-view="aes"></section>
+  <section class="view" id="hash" data-view="hash"></section>
+  <section class="view" id="cracking" data-view="cracking"></section>
+  <section class="view" id="tools" data-view="tools"></section>
+  <section class="view" id="game" data-view="game"></section>
+  <section class="view" id="world" data-view="world"></section>
+  <section class="view" id="video" data-view="video"></section>
+  <section class="view" id="contact" data-view="contact"></section>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <p class="foot-meta">Null Cipher · Computer Security and Cryptography · group project · 2026</p>
+  </div>
+</footer>
+
+<nav class="dock" id="dock" aria-label="Quick navigation">
+  <button id="motion-toggle" type="button" title="Pause or resume the animation">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+    <span>Motion</span>
+  </button>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/core/util.js"></script>
+<script src="js/core/caesar.js"></script>
+<script src="js/core/playfair.js"></script>
+<script src="js/core/hill.js"></script>
+<script src="js/core/des.js"></script>
+<script src="js/core/aes.js"></script>
+<script src="js/core/rsa.js"></script>
+<script src="js/core/hash.js"></script>
+<script src="js/core/world.js"></script>
+<script src="js/core/origins.js"></script>
+<script src="js/core/finale.js"></script>
+<script src="js/core/city.js"></script>
+<script src="js/core/md5.js"></script>
+<script src="js/core/attack.js"></script>
+<script src="js/bg.js"></script>
+<script src="js/herofx.js"></script>
+<script src="js/reveal.js"></script>
+<script src="js/py-sources.js"></script>
+<script src="js/ui/common.js"></script>
+<script src="js/ui/home.js"></script>
+<script src="js/ui/caesar.js"></script>
+<script src="js/ui/playfair.js"></script>
+<script src="js/ui/hill.js"></script>
+<script src="js/ui/des.js"></script>
+<script src="js/ui/rsa.js"></script>
+<script src="js/ui/aes.js"></script>
+<script src="js/ui/hash.js"></script>
+<script src="js/ui/cracking.js"></script>
+<script src="js/ui/avalanche.js"></script>
+<script src="js/ui/contact.js"></script>
+<script src="js/ui/video.js"></script>
+<script src="js/ui/tools.js"></script>
+<script src="js/ui/game.js"></script>
+<script src="js/ui/world-renderer.js"></script>
+<script src="js/ui/city-scene.js"></script>
+<script src="js/ui/world.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
